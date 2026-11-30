@@ -43,6 +43,8 @@ I'm now specializing in data analysis. I enjoy turning raw data into clear KPIs 
 | Project | Description | Tools |
 |---|---|---|
 | ProjetACP | PCA and clustering of French crime statistics by department | Python |
+| ProjetAnalysesentiments | weet sentiment classification (negative / neutral / positive) with TF-IDF and scikit-learn: Naive Bayes, Logistic Regression, SVM and MLP compared, plus an emoji analysis. | Python |
+
 
 ## 🌍 Languages
 Arabic (native) · French (C1) · English (B2)
