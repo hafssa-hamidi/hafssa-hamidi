@@ -43,7 +43,8 @@ I'm now specializing in data analysis. I enjoy turning raw data into clear KPIs 
 | Project | Description | Tools |
 |---|---|---|
 | ProjetACP | PCA and clustering of French crime statistics by department | Python |
-| ProjetAnalysesentiments | weet sentiment classification (negative / neutral / positive) with TF-IDF and scikit-learn: Naive Bayes, Logistic Regression, SVM and MLP compared, plus an emoji analysis. | Python |
+| ProjetAnalysesentiments | Tweet sentiment classification (negative / neutral / positive) with TF-IDF and scikit-learn: Naive Bayes, Logistic Regression, SVM and MLP compared, plus an emoji analysis. | Python |
+| ProjetOpenFoodFacts | Data mining on 54,249 French food products from Open Food Facts: dataset built with SQL, data cleaning, clustering (K-means, EM, PCA) and association rules (Apriori) linking additives to ultra-processing. | R, DuckDB, ggplot2 |
 
 
 ## 🌍 Languages
