@@ -39,13 +39,16 @@ I'm now specializing in data analysis. I enjoy turning raw data into clear KPIs 
 - **Python**: pandas, NumPy, matplotlib (basics)
 - **Statistics**: PCA, clustering
 
+  
 ## 📂 Projects
 | Project | Description | Tools |
 |---|---|---|
-| ProjetACP | PCA and clustering of French crime statistics by department | Python |
-| ProjetAnalysesentiments | Tweet sentiment classification (negative / neutral / positive) with TF-IDF and scikit-learn: Naive Bayes, Logistic Regression, SVM and MLP compared, plus an emoji analysis. | Python |
-| ProjetOpenFoodFacts | Data mining on 54,249 French food products from Open Food Facts: dataset built with SQL, data cleaning, clustering (K-means, EM, PCA) and association rules (Apriori) linking additives to ultra-processing. | R, DuckDB, ggplot2 |
-
+| [ProjetOpenFoodFacts](https://github.com/hafssa-hamidi/ProjetOpenFoodFacts) | Data mining on 54,249 French food products from Open Food Facts: dataset built with SQL, data cleaning, clustering (K-means, EM, PCA) and association rules (Apriori) linking additives to ultra-processing. | R, DuckDB, ggplot2 |
+| [ProjetAnalysesentiments](https://github.com/hafssa-hamidi/ProjetAnalysesentiments) | Tweet sentiment classification (negative / neutral / positive) with TF-IDF and scikit-learn: Naive Bayes, Logistic Regression, SVM and MLP compared, plus an emoji analysis. | Python, scikit-learn |
+| [ProjetACP](https://github.com/hafssa-hamidi/ProjetACP) | PCA and clustering of French crime statistics by department. | Python |
+| [telecom-realtime-analytics](https://github.com/hafssa-hamidi/telecom-realtime-analytics) | Real-time pipeline analyzing telecom customer data (calls, daily charges, churn): streaming with Kafka, processing with PySpark Structured Streaming, results stored in MySQL and visualized with Matplotlib. | Python, Kafka, PySpark, MySQL |
+| [word2vec-bert-similar-categories](https://github.com/hafssa-hamidi/word2vec-bert-similar-categories) | NLP project: scraping ~500 product categories from Jumia, then finding similar categories with Word2Vec and BERT embeddings (cosine similarity), evaluated with precision, recall and F1. | Python, Gensim, Transformers, Selenium |
+| [web-scraping-us-companies](https://github.com/hafssa-hamidi/web-scraping-us-companies) | Scraping the 100 largest US companies by revenue from Wikipedia into a clean CSV dataset. | Python, BeautifulSoup, Pandas |
 
 ## 🌍 Languages
 Arabic (native) · French (C1) · English (B2)
