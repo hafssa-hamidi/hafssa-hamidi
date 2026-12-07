@@ -1,16 +1,16 @@
 # Hi, I'm Hafssa Hamidi 👋
 
-### Aspiring Data Analyst | Computer Engineer | M2 Student
+### Aspiring Data Analyst / Data Science | Computer Engineer | M2 Student
 
 🎓 Master's student (M2 **IDEAL**) at Université de Lorraine — Metz, France  
 💻 Computer Engineering degree — ENSA Marrakech (2024)  
-🔎 **Looking for a 6-month Data Analyst internship — April to September 2027**
+🔎 **Looking for a 6-month Data Analyst / Data Science internship — April to September 2027**
 
 ---
 
 ## 👩‍💻 About me
 Before my Master's, I spent 1.5 years as an HRIS consultant, where I worked daily with employee and payroll data: cleaning it in Excel, loading it into SQL Server and adapting the database to each client's business rules.  
-I'm now specializing in data analysis. I enjoy turning raw data into clear KPIs and insights that support business decisions.
+I'm now specializing in data analysis/data science. I enjoy turning raw data into clear KPIs and insights that support business decisions.
 
 ## 💼 Experience
 
